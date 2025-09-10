@@ -27,11 +27,33 @@ PRODUCT_CHARACTERISTICS := nosdcard
 PRODUCT_GMS_CLIENTID_BASE := android-xiaomi
 
 # ROM Flags
-WITH_GMS := false
+WITH_GMS := true
+TARGET_CORE_GMS_EXTRAS := true
 
 # Enable DM file pre-opting to reduce first boot time
 # Note that this may significantly increase your compilation time!
 PRODUCT_DEX_PREOPT_GENERATE_DM_FILES := true
+
+# Lunch banner maintainer variable
+RISING_MAINTAINER="Enceka"
+
+# Chipset/Maintainer properties (ro.rising.chipset/ro.rising.maintainer)
+# Set RISING_MAINTAINER for version control
+# (Optional if builder is setting properties via init_<device>.cpp)
+PRODUCT_BUILD_PROP_OVERRIDES += \
+    RisingChipset="Dimensity 8200U" \
+    RisingMaintainer="Enceka"
+
+RISING_MAINTAINER := Enceka
+
+# Disable/enable blur support, false by default
+TARGET_ENABLE_BLUR := false
+
+# Whether to ship aperture camera, false by default
+PRODUCT_NO_CAMERA := true
+
+# Whether to ship lawnchair launcher, false by default
+TARGET_PREBUILT_LAWNCHAIR_LAUNCHER := false
 
 PRODUCT_BUILD_PROP_OVERRIDES += \
     BuildFingerprint="xiaomi/pearl/pearl:15/AP3A.240905.015.A2/OS2.0.207.0.VLHCNXM:user/release-keys"
