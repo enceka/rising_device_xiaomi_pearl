@@ -56,7 +56,8 @@ PRODUCT_NO_CAMERA := true
 TARGET_PREBUILT_LAWNCHAIR_LAUNCHER := false
 
 PRODUCT_BUILD_PROP_OVERRIDES += \
-    BuildFingerprint="xiaomi/pearl/pearl:15/AP3A.240905.015.A2/OS2.0.207.0.VLHCNXM:user/release-keys"
+    BuildFingerprint="xiaomi/pearl/pearl:15/AP3A.240905.015.A2/OS2.0.207.0.VLHCNXM:user/release-keys" \
+    DeviceProduct=$(PRODUCT_SYSTEM_NAME)
 
 # Set BUILD_FINGERPRINT variable to be picked up by both system and vendor build.prop
 BUILD_FINGERPRINT := Xiaomi/pearl/pearl:15/AP3A.240905.015.A2/OS2.0.207.0.VLHCNXM:user/release-keys
