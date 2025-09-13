@@ -1,3 +1,5 @@
+ro.product.property_source_order=odm,product,vendor,system_ext,system
+
 # Product
 bluetooth.device.default_name=Redmi Note 12T Pro
 vendor.usb.product_string=Redmi Note 12T Pro
