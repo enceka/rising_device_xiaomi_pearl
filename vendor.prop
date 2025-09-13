@@ -270,9 +270,6 @@ debug.sf.treat_170m_as_sRGB=1
 ro.vendor.mtk_thermal_2_0=1
 
 # TEE
-ro.hardware.gatekeeper=mitee
-ro.hardware.wechat=mitee
-ro.hardware.kmsetkey=mitee
 ro.vendor.mtk_tee_gp_support=1
 ro.vendor.mtk_mitee_support=1
 ro.vendor.mtk_microtrust_tee_support=1
