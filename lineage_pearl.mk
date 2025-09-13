@@ -21,7 +21,6 @@ PRODUCT_MODEL := 23054RA19C
 PRODUCT_MANUFACTURER := Xiaomi
 
 PRODUCT_SYSTEM_NAME := pearl
-PRODUCT_SYSTEM_DEVICE := pearl
 PRODUCT_CHARACTERISTICS := nosdcard
 
 PRODUCT_GMS_CLIENTID_BASE := android-xiaomi
@@ -56,8 +55,7 @@ PRODUCT_NO_CAMERA := true
 TARGET_PREBUILT_LAWNCHAIR_LAUNCHER := false
 
 PRODUCT_BUILD_PROP_OVERRIDES += \
-    BuildFingerprint="xiaomi/pearl/pearl:15/AP3A.240905.015.A2/OS2.0.207.0.VLHCNXM:user/release-keys" \
-    DeviceProduct="Redmi Note 12T Pro"
+    BuildFingerprint="xiaomi/pearl/pearl:15/AP3A.240905.015.A2/OS2.0.207.0.VLHCNXM:user/release-keys"
 
 # Set BUILD_FINGERPRINT variable to be picked up by both system and vendor build.prop
 BUILD_FINGERPRINT := Xiaomi/pearl/pearl:15/AP3A.240905.015.A2/OS2.0.207.0.VLHCNXM:user/release-keys

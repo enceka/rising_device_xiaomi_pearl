@@ -96,6 +96,10 @@ PRODUCT_PACKAGES += \
 PRODUCT_PACKAGES += \
     android.hardware.bluetooth-service.mediatek
 
+# Camera
+PRODUCT_PACKAGES += \
+    Aperture
+
 # ConsumerIR
 PRODUCT_PACKAGES += \
     android.hardware.ir-service.example
