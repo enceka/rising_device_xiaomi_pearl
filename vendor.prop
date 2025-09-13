@@ -237,7 +237,6 @@ ro.vendor.mtk.sensor.support=yes
 
 # SOC
 ro.soc.manufacturer=Mediatek
-ro.product.marketname=Redmi Note 12T Pro
 
 # SF
 ro.surface_flinger.primary_display_orientation=ORIENTATION_0
