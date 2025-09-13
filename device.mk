@@ -314,7 +314,7 @@ PRODUCT_COPY_FILES += \
 
 # Properties
 PRODUCT_COPY_FILES += \
-    $(call find-copy-subdir-files,*,$(LOCAL_PATH)/pearl_build.prop,$(TARGET_COPY_OUT_ODM)/etc)
+    $(LOCAL_PATH)/pearl_build.prop:$(TARGET_COPY_OUT_ODM)/etc/pearl_build.prop
 
 # Speed profile services and wifi-service to reduce RAM and storage.
 PRODUCT_SYSTEM_SERVER_COMPILER_FILTER := speed-profile
