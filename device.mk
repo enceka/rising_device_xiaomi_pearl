@@ -200,9 +200,7 @@ PRODUCT_PACKAGES += \
     WifiResOverlayMT6895
 
 PRODUCT_PACKAGES += \
-    LineageApertureOverlayMT6895 \
     LineageSettingsOverlayMT6895 \
-    LineageDialerMT6895 \
     LineageSDKOverlayMT6895 \
     PowerOffAlarmOverlayMT6895
 
